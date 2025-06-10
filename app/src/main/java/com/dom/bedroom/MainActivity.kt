@@ -26,8 +26,11 @@ class MainActivity : ComponentActivity() {
                     )
                 }
             }
+
         }
+
     }
+
 }
 
 @Composable
